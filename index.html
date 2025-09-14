@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trusted Affiliate Deals - Best Product Reviews & Offers</title>
+    <meta name="description" content="Professional affiliate marketing site with trusted deals, reviews, and product comparisons.">
+    <meta name="keywords" content="affiliate, reviews, deals, trusted product, buy online">
+    <style>
+        /* Reset & Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: #f9fafb;
+            color: #333;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        /* Container */
+        .container {
+            width: 95%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(90deg, #4A90E2, #357ABD);
+            color: #fff;
+            padding: 20px 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            text-align: center;
+        }
+        nav {
+            margin-top: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #ffffffcc;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #f4e04d;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1503602642458-232111445657?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            color: #fff;
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+        }
+
+        /* Section Titles */
+        h2.section-title {
+            color: #357ABD;
+            font-size: 2rem;
+            margin-bottom: 15px;
+            text-align: center;
+            border-bottom: 3px solid #f4e04d;
+            padding-bottom: 10px;
+        }
+
+        /* Product Cards Grid */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        /* Product Card Styles */
+        .product-card {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 6px 12px rgba(53, 122, 189, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 20px rgba(53, 122, 189, 0.4);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+
+        .product-info {
+            padding: 15px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #357ABD;
+            margin-bottom: 10px;
+            min-height: 3em;
+        }
+
+        .rating {
+            margin-bottom: 8px;
+            color: #f4e04d;
+            font-size: 1.1rem;
+        }
+
+        .price {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #2c3e50;
+        }
+        .price .original {
+            text-decoration: line-through;
+            color: #9b9b9b;
+            margin-left: 8px;
+            font-weight: 400;
+            font-size: 0.9rem;
+        }
+
+        .buy-btn {
+            background: #f4e04d;
+            color: #2c3e50;
+            text-align: center;
+            padding: 12px 0;
+            font-weight: 700;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background 0.3s ease;
+            box-shadow: 0 4px 6px rgba(244, 224, 77, 0.5);
+        }
+        .buy-btn:hover {
+            background: #357ABD;
+            color: #fff;
+            box-shadow: none;
+        }
+
+        /* Review Section */
+        .review-section {
+            background: #fff;
+            padding: 30px 20px;
+            border-radius: 10px;
+            box-shadow: 0 6px 12px rgba(53,122,189,0.2);
+            margin: 40px 0;
+        }
+        .review-section p {
+            font-style: italic;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            color: #555;
+        }
+        .review-author {
+            font-weight: 700;
+            color: #357ABD;
+            font-size: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 25px 10px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            nav a {
+                margin: 0 8px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Trusted Affiliate Deals</div>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Best Deals & Trusted Product Reviews</h1>
+            <p>Your go-to place for honest opinions, expert comparisons, and amazing affiliate offers. Shop smart and save more!</p>
+        </div>
+    </section>
+
+    <section class="container" id="products">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="products-grid">
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Smart Watch" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-title">Smart Watch X200</h3>
+                    <div class="rating">⭐⭐⭐⭐☆</div>
+                    <p class="price">₹6,999 <span class="original">₹9,999</span></p>
+                    <a href="https://www.amazon.in/dp/B08N5LNQCX" target="_blank" class="buy-btn" rel="nofollow noopener">Buy Now</a>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wireless Headphones" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-title">Wireless Headphones ABC</h3>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p class="price">₹5,499 <span class="original">₹7,499</span></p>
+                    <a href="https://www.amazon.in/dp/B07XJ8C8F5" target="_blank" class="buy-btn" rel="nofollow noopener">Buy Now</a>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bluetooth Speaker" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-title">Bluetooth Speaker Z10</h3>
+                    <div class="rating">⭐⭐⭐⭐☆</div>
+                    <p class="price">₹3,299 <span class="original">₹4,999</span></p>
+                    <a href="https://www.amazon.in/dp/B07K8PZDRP" target="_blank" class="buy-btn" rel="nofollow noopener">Buy Now</a>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fitness Band" class="product-img">
+                <div class="product-info">
+                    <h3 class="product-title">Fitness Band Pro</h3>
+                    <div class="rating">⭐⭐⭐⭐⭐</div>
+                    <p class="price">₹2,499 <span class="original">₹3,499</span></p>
+                    <a href="https://www.amazon.in/dp/B07D7P4X1T" target="_blank" class="buy-btn" rel="nofollow noopener">Buy Now</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="container review-section" id="reviews">
+        <h2 class="section-title">Customer Reviews</h2>
+        <p>"Trusted Affiliate Deals helped me find the best products with honest reviews. Highly recommend their suggestions!"</p>
+        <p class="review-author">- Priya S.</p>
+
+        <p>"The product comparisons made my shopping decision so much easier. Great deals and seamless experience."</p>
+        <p class="review-author">- Arun M.</p>
+
+        <p>"Fast delivery and superb prices through their affiliate links. I save money every purchase!"</p>
+        <p class="review-author">- Kavitha R.</p>
+    </section>
+
+    <section class="container" id="about">
+        <h2 class="section-title">About Us</h2>
+        <p>At Trusted Affiliate Deals, we're dedicated to helping you shop smarter by providing honest product reviews, expert comparisons, and the best affiliate deals available online. Our mission is to build trust and deliver true value to our community of shoppers.</p>
+        <p>We believe in transparency and only promote products we're confident will benefit you. Every product you see here has been carefully selected and researched by our team to ensure quality and performance.</p>
+    </section>
+
+    <section class="container" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <p>If you have any questions, suggestions or want to collaborate with us, please get in touch:</p>
+        <form action="#" method="POST" onsubmit="return false;" style="max-width: 500px; margin: auto;">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required style="width: 100%; padding: 10px; margin: 8px 0; border-radius: 5px; border: 1px solid #ccc;"><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required style="width: 100%; padding: 10px; margin: 8px 0; border-radius: 5px; border: 1px solid #ccc;"><br>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" required style="width: 100%; padding: 10px; margin: 8px 0; border-radius: 5px; border: 1px solid #ccc;"></textarea><br>
+            <button type="submit" style="background-color: #357ABD; color: #fff; border: none; padding: 12px 20px; border-radius: 5px; font-weight: 700; cursor: pointer;">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Trusted Affiliate Deals. All rights reserved.</p>
+        <p>Disclaimer: We participate in affiliate programs and may earn commissions from purchases made through our links.</p>
+    </footer>
+</body>
+</html>
